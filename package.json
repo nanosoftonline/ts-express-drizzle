@@ -1,0 +1,25 @@
+{
+  "name": "ts-express-drizzle",
+  "version": "1.0.0",
+  "description": "Setting up a TypeScript Express server from scratch involves initializing a Node.js project, installing necessary dependencies, configuring TypeScript, and creating the server file.",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node --env-file=.env dist/server.js",
+    "dev": "node --watch --env-file=.env src/server.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "drizzle-orm": "^0.44.7",
+    "express": "^5.1.0",
+    "postgres": "^3.4.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
